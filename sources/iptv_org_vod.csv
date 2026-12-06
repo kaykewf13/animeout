@@ -75,7 +75,7 @@ Filmes,Movies;Series,Battlestar Galactica,https://jmp2.uk/plu-69d7ebff029c431826
 Filmes,Movies,BET Cinema,https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8,https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png,BETCinema.us@SD,iptv-org
 Filmes,Movies,BET Comedy Movies,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8,https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png,BETComedyMovies.us@SD,iptv-org
 Filmes,Movies,BET Visionaries,https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8,https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png,BETVisionaries.us@SD,iptv-org
-Filmes,Movies,Bhojpuri Cinema (720p),https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png,BhojpuriCinema.in@SD,iptv-org
+Filmes,Movies,Bhojpuri Cinema (1080p),https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png,BhojpuriCinema.in@SD,iptv-org
 Filmes,Movies,BIZ Cinema (1080p),https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8,https://biztv.uz/static/media/biz-cinema.286b83dc.png,BIZCinema.uz@SD,iptv-org
 Filmes,Movies,Blokbaster HD (1080p),http://stream.mcquack.net/364/index.m3u8,https://i.imgur.com/KcOi4Os.png,Blokbaster.ru@HD,iptv-org
 Filmes,Movies,Bollygold (1080p),https://jmp2.uk/stvp-IN4000600Q,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png,Bollygold.in@HD,iptv-org
@@ -327,6 +327,7 @@ Filmes,Movies,Jiangxi Movie Channel,https://play-live-hls.jxtvcn.com.cn/live-cit
 Filmes,Movies,Jilin Movie Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8,https://www.tvchinese.net/uploads/tv/jlyspd.jpg,JilinMovieChannel.cn@SD,iptv-org
 Filmes,Movies,Kairali We (576p),https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png,KairaliWe.in@SD,iptv-org
 Filmes,Movies,Kantipur Max [Geo-blocked],https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8,https://i.imgur.com/EZUyzhG.jpg,KantipurMax.np@SD,iptv-org
+Filmes,Entertainment;Movies,KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8,https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png,KCM.sg@SD,iptv-org
 Filmes,Entertainment;Movies,KCM India (1080p) [Geo-blocked],https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8,https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png,KCM.sg@India,iptv-org
 Filmes,Kids;Movies,Kids Movie Club,https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8,https://i.imgur.com/avFk0Tt.png,KidsMovieClub.us@SD,iptv-org
 Filmes,Kids;Movies,KidsFlix (1080p) [Not 24/7],https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50,https://i.imgur.com/4Pn0ADQ.png,KidsFlix.us@SD,iptv-org
@@ -438,6 +439,7 @@ Filmes,Movies,NonStop Kung Fu DK,https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3
 Filmes,Movies,NonStop Kung Fu NO,https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8,https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png,NonStopKungFu.se@NO,iptv-org
 Filmes,Movies,NOST (720p),https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg,NOST.us@SD,iptv-org
 Filmes,Movies,Nostalgia TV (1080p),https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8,https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png,NostalgiaTV.ro@HD,iptv-org
+Filmes,Movies,Novosilky TV (720p),https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8,https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg,NovosilkyTV.ua@SD,iptv-org
 Filmes,Movies,ON Movies (720p),https://freem3u.xyz/api/live/play.m3u8?vid=181,https://i.ibb.co/fdbgvtT8/IMG-2523.webp,ONMovies.vn@SD,iptv-org
 Filmes,Movies,Oscar Movies Bhojpuri (720p),https://cdn.pishow.tv/ott/live/233/master.m3u8,https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540,OscarMoviesBhojpuri.in@SD,iptv-org
 Filmes,Movies,OSN Movies Action (1080p),http://116.90.120.151:8000/play/a0ax/index.m3u8,https://i.imgur.com/uOzyKup.png,OSNMoviesAction.ae@SD,iptv-org
@@ -581,6 +583,7 @@ Filmes,Movies,Polsat Film HD,http://92.63.196.180:8080/live/74173747597177/7vfxk
 Filmes,Movies,Popcorn Central (1080p),https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8,https://i.imgur.com/ULGVjyC.png,PopcornCentral.mx@SD,iptv-org
 Filmes,Movies,Premialnoe HD (1080p),http://stream.mcquack.net/421/index.m3u8,https://i.imgur.com/ck4aLBP.png,Premialnoe.ru@HD,iptv-org
 Filmes,Entertainment;Movies;Series,Primired (1080p) [Not 24/7],https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8,https://primired.vercel.app/imgs/primired-logo.png,Primired.ar@HD,iptv-org
+Filmes,Movies,"like Gecko) Chrome/158.0.0.0 Safari/537.36"" group-title=""Movies"",Pro Cinema (576i)",https://dokagents.site/live/procinema/mono.m3u8,https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521,ProCinema.ro@SD,iptv-org
 Filmes,Movies,Prokino (360p),http://dtv.vol.net.ua/ProKino/index.m3u8,https://i.imgur.com/Vm9nbi8.png,Prokino.ua@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/147.0.0.0 Safari/537.36"" group-title=""Movies"",Public Movies (576p)",https://fta.ektv.in/live/239/master.m3u8,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MOVIES/images/LOGO_HD/image.png,PublicMovies.in@SD,iptv-org
 Filmes,Movies,Punjabi Shorts (1080p),https://gtc.ottlive.co.in/punjabshort/index.m3u8,https://www.thegtcnetwork.com/punjabi-shorts.jpg,PunjabiShorts.in@SD,iptv-org
@@ -694,6 +697,9 @@ Filmes,Movies,TV1000,http://stream.mcquack.net/100/tracks-v1a1/mono.ts.m3u8?ads=
 Filmes,Movies,TV1000 Russian Kino Global,http://213.91.179.28:8000/play/a0bx,https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png,TV1000RussianKinoGlobal.ru@SD,iptv-org
 Filmes,Movies,TV Land Drama,https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8,https://i.imgur.com/y1rXIAS.png,TVLandDrama.us@SD,iptv-org
 Filmes,Movies,TVCARiB Cinema (720p) [Not 24/7],https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8,https://i.imgur.com/fvGlwKo.png,TVCARiBCinema.sx@SD,iptv-org
+Filmes,Movies,Tvoye Kino Action,http://194.213.121.1:4321/udp/228.0.3.174:1234,https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png,TvoyeKinoAction.ua@SD,iptv-org
+Filmes,Movies,Tvoye Kino Hit,http://194.213.121.1:4321/udp/228.0.3.173:1234,https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg,TvoyeKinoHit.ua@SD,iptv-org
+Filmes,Movies,Tvoye Kino Relax,http://194.213.121.1:4321/udp/228.0.3.175:1234,https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg,TvoyeKinoRelax.ua@SD,iptv-org
 Filmes,Movies,TVS Drive In Movie (360p),https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8,https://i.imgur.com/OR9APjb.png,TVSDriveInMovie.us@SD,iptv-org
 Filmes,Movies,TVS Film Noir Network (720p),https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8,https://i.imgur.com/A4yWhQw.png,TVSFilmNoirNetwork.us@SD,iptv-org
 Filmes,Movies;Series,Twentyseven HD (1080p) [Geo-blocked],https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd,https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png,Twentyseven.it@HD,iptv-org
@@ -737,6 +743,7 @@ Filmes,Movies,Xtrema Terror,https://stmv6.voxtvhd.com.br/cineterror/cineterror/p
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Yes Movies Action (1080p)",http://stream.mcquack.net/380/index.m3u8,https://i.imgur.com/Bgz7p5F.png,YesMoviesAction.il@SD,iptv-org
 Filmes,Classic;Movies,ZB Cinema (1080p),https://server.zillarbarta.com/ZBCINEMA/index.m3u8,https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png,ZBCinema.in@HD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/154.0.0.0 Safari/537.36"" group-title=""Movies"",Zee Action (576p)",http://103.175.73.12:8080/live/270/270_0.m3u8,https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540,ZeeAction.in@SD,iptv-org
+Filmes,Movies,Zee Cinema HD (1080p),https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8,https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png,ZeeCinema.in@HD,iptv-org
 Filmes,Movies,Zee South Flix (1080p),https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8,https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png,ZeeSouthFlix.in@HD,iptv-org
 Series,Classic;Comedy;Public;Series,3Cat Plats bruts (1080p),https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8,https://i.imgur.com/49ZENis.png,3CatPlatsbruts.es@SD,iptv-org
 Series,Series,4ever Drama (1080p),http://stream.mcquack.net/260/index.m3u8,https://i.imgur.com/CD3vZU6.png,4everDrama.ua@SD,iptv-org
@@ -753,6 +760,9 @@ Series,Series,90210,https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8,https://im
 Series,Series,A2 (576p),http://s7.merlive.am/Amedia2/index.m3u8,https://i.imgur.com/NqHla2V.png,A2.ru@SD,iptv-org
 Series,Series,Acapulco Shore,https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8,https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png,AcapulcoShore.us@LatAm,iptv-org
 Series,Series,Acapulco Shore US,https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8,https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png,AcapulcoShore.us@US,iptv-org
+Series,Series,Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked],https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8,https://i.imgur.com/QWzEK8i.png,AdultSwimBlackJesus.us@SD,iptv-org
+Series,Series,Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked],https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8,https://i.imgur.com/47za7Yq.png,AdultSwimTheEricAndreShow.us@SD,iptv-org
+Series,Series,Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked],https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8,https://i.imgur.com/uLoRE4F.png,AdultSwimYourPrettyFaceIsGoingToHell.us@SD,iptv-org
 Series,Series,Afra Series,https://afrashls.wns.live/hls/stream.m3u8,,AfraSeries.ir@SD,iptv-org
 Series,Series,Alerte a Malibu,https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8,https://i.imgur.com/hBiB6uk.png,AlerteaMalibu.us@France,iptv-org
 Series,Series,All Reality by WE tv (1080p),https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8,https://i.imgur.com/HZTz5HJ.png,AllRealitybyWEtv.us@SD,iptv-org
