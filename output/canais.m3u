@@ -5263,6 +5263,10 @@ http://138.121.15.230:9002/CINECANAL/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 #EXTINF:-1 group-title="CANAIS",CineLatino (720p)
 http://168.196.127.137:6001/play/a08o/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Cinema 1 (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Cinema 2 (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 group-title="CANAIS",like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Movies",Cinema (Mongolia) (1080p)
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
 #EXTINF:-1 group-title="CANAIS",like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Movies",MovieBox (1080p)
@@ -5279,10 +5283,14 @@ https://live.colatvromania.com/cinemaraton/manifest
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Cinemax 2
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",Cinemax (Brazil) (720p)
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Cinemax (Czech Republic)
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Cinemax (United States) West (720p)
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Cinemax Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 #EXTINF:-1 group-title="CANAIS",Cinemax Asia Taiwan (1080p)
 http://125.227.210.55:1001/VideoInput/play.ts
 #EXTINF:-1 group-title="CANAIS",Cinemax Classics (1080p)
@@ -5413,6 +5421,8 @@ https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",FMH Movies (1080p)
 http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:-1 group-title="CANAIS",FreeTV Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",FrightFlix (720p)
@@ -5471,6 +5481,8 @@ https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae04
 http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO 2 (Brazil) (720p)
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 2 (Czech Republic)
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 2 Central Europe HD (1080p) [Geo-blocked]
@@ -5481,10 +5493,14 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 3 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO3_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO (Brazil) HD (720p)
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO (Czech Republic)
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO (United States) (720p)
 http://tvsen7.aynascope.net/hbo/index.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 #EXTINF:-1 group-title="CANAIS",HBO Asia SD (576p)
 http://103.148.210.190:8000/play/a0s8/index.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO Asia Taiwan (1080p)
@@ -5493,6 +5509,12 @@ http://125.227.210.55:1003/VideoInput/play.ts
 http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO Hits (720p)
 http://tvsen7.aynascope.net/hbo2/index.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO Mundi (720p)
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO Pop (720p)
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO Signature (720p)
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Hero (720p) [Not 24/7]
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 group-title="CANAIS",HerSphere (1080p) [Geo-blocked]
@@ -6087,6 +6109,8 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 group-title="CANAIS",Star Movies Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Star Tamil Television (360p)
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
 #EXTINF:-1 group-title="CANAIS",Star Trek Movies
@@ -6183,6 +6207,8 @@ https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Warner Channel (1080p)
 https://cdnbarinas.tvzamora.com/warner/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Warner Channel Brazil (720p)
+https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Warner Channel Colombia (1080p)
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Warner Channel Mexico (1080p) [Geo-blocked]
@@ -6805,6 +6831,8 @@ https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/i
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Saphire (1080p)
 http://77.232.131.211/Sapfir/manifest.m3u8
+#EXTINF:-1 group-title="CANAIS",Savri Maranan
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Scorpion
 https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8
 #EXTINF:-1 group-title="CANAIS",Scorpion DK
@@ -6909,8 +6937,12 @@ http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 group-title="CANAIS",TNT Novelas (1080p)
 http://158.172.155.130:8000/play/a0at/index.m3u8
+#EXTINF:-1 group-title="CANAIS",TNT Novelas Brazil (720p)
+https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",TNT Series Latin America (1080p)
 http://168.196.127.137:6001/play/a095/index.m3u8
+#EXTINF:-1 group-title="CANAIS",TNT Series Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="CANAIS",Top Crime [Geo-blocked]
