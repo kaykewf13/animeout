@@ -6029,6 +6029,8 @@ https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/mas
 https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
 #EXTINF:-1 group-title="CANAIS",Rawhide CA
 https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
+#EXTINF:-1 group-title="CANAIS",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 group-title="CANAIS",Rodnoe Kino (576p)
