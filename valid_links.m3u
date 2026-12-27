@@ -5459,6 +5459,8 @@ http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 group-title="CANAIS",CHC Action (1080p)
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Christmas Magic (720p)
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 #EXTINF:-1 group-title="CANAIS",CINDIE TV (1080p)
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 group-title="CANAIS",Cine34 [Geo-blocked]
@@ -5747,6 +5749,8 @@ http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS",HBO 2 Latin America (720p)
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 2 Latin America HD (1080p)
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 group-title="CANAIS",HBO 3 (Czech Republic)
@@ -6237,8 +6241,6 @@ https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 group-title="CANAIS",Pocket Films
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
-#EXTINF:-1 group-title="CANAIS",Polsat Film HD
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
 #EXTINF:-1 group-title="CANAIS",Popcorn Central (1080p)
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 group-title="CANAIS",Primired (1080p) [Not 24/7]
@@ -6529,10 +6531,14 @@ http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Zee Aflam (576p)
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Zee Bollywood (576p)
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Zee Cinema HD (1080p)
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 group-title="CANAIS",Zee South Flix (1080p)
 https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",Zee Talkies (1080p)
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8
 #EXTINF:-1 group-title="CANAIS",3Cat Plats bruts (1080p)
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 group-title="CANAIS",5 Cops
@@ -7247,6 +7253,8 @@ http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 http://38.250.174.39:8199/play/a01k/index.m3u8
 #EXTINF:-1 group-title="CANAIS",TNT Series Latin America (1080p)
 http://168.196.127.137:6001/play/a095/index.m3u8
+#EXTINF:-1 group-title="CANAIS",TNT Series Latin America Mexico (720p)
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="CANAIS",Top Crime (1080p) [Geo-blocked]
@@ -7319,3 +7327,5 @@ https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 #EXTINF:-1 group-title="CANAIS",Zee Alwan (1080p)
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
+#EXTINF:-1 group-title="CANAIS",Zee Alwan Egypt (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
