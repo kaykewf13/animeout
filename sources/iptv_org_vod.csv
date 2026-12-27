@@ -68,7 +68,6 @@ Filmes,Movies,AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8,https://upl
 Filmes,Movies,AXN (Portugal) (1080p),http://188.115.15.121:8000/play/a02z,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,AXN.pt@SD,iptv-org
 Filmes,Movies,AXN (Spain) (720p),http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,AXN.es@SD,iptv-org
 Filmes,Movies;Series,AXN Asia Indonesia (720p),http://103.165.207.108:8000/play/a00n/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,AXNAsia.sg@Indonesia,iptv-org
-Filmes,Movies;Series,AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,AXNAsia.sg@Taiwan,iptv-org
 Filmes,Movies;Series,AXN Asia Vietnam (720p),http://antm.dynu.net:14285/rtp/232.84.1.14:8058,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,AXNAsia.sg@Vietnam,iptv-org
 Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies"",AXN Black (Germany)",http://46.244.99.71:8181/stream/35/index.m3u8,https://i.imgur.com/Peo1QiZ.png,AXNBlack.de@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",AXN Black (United States)",http://85.14.32.26:8800/udp/239.100.10.17:5000,https://i.imgur.com/Peo1QiZ.png,AXNBlack.us@Bulgary,iptv-org
@@ -165,7 +164,7 @@ Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"
 Filmes,Movies,Cinecanal (1080p),http://15.204.246.24:8080/CinecanalHD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png,Cinecanal.us@Panregional,iptv-org
 Filmes,Movies,Cinecanal Pacific (1080p),http://38.250.174.39:8199/play/a03c/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png,Cinecanal.us@Pacific,iptv-org
 Filmes,Movies,Cinecanal South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png,Cinecanal.us@South,iptv-org
-Filmes,Movies,CineLatino (720p),http://168.196.127.137:6001/play/a08o/index.m3u8,https://i.imgur.com/2V0R0xT.png,CineLatino.mx@SD,iptv-org
+Filmes,Movies,CineLatino (720p),http://200.115.120.1:8000/play/ca129/index.m3u8,https://i.imgur.com/2V0R0xT.png,CineLatino.mx@SD,iptv-org
 Filmes,Movies,Cinema 1 (540p),http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8,https://i.imgur.com/qvfmqE1.png,Cinema1.ae@SD,iptv-org
 Filmes,Movies,Cinema 2 (540p),http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8,https://i.imgur.com/rOvgTZf.png,Cinema2.ae@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/144.0.0.0 Safari/537.36"" group-title=""Movies"",Cinema (Mongolia) (1080p)",https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd,https://www.mongolsat.mn/assets/img/channel/914.png,Cinema.mn@SD,iptv-org
@@ -180,7 +179,6 @@ Filmes,Movies,Cinemax (Czech Republic) Romania (576i),https://rundle.tv/proxy5.p
 Filmes,Movies,Cinemax (United States) West (720p),http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png,Cinemax.us@West,iptv-org
 Filmes,Movies,Cinemax Asia (720p) [Geo-blocked],https://tinyurl.com/44efw2rx,https://i.imgur.com/c8crJfA.png,CinemaxAsia.sg@SD,iptv-org
 Filmes,Movies,Cinemax Asia HD (1080p),https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd,https://i.imgur.com/c8crJfA.png,CinemaxAsia.sg@HD,iptv-org
-Filmes,Movies,Cinemax Asia Taiwan (1080p),http://125.227.210.55:1001/VideoInput/play.ts,https://i.imgur.com/c8crJfA.png,CinemaxAsia.sg@Taiwan,iptv-org
 Filmes,Movies,Cinemax Asia Vietnam (720p),http://antm.dynu.net:14285/rtp/232.84.1.20:8094,https://i.imgur.com/c8crJfA.png,CinemaxAsia.sg@Vietnam,iptv-org
 Filmes,Movies,Cinemax Classics (1080p),http://23.237.104.106:8080/USA_5STARMAX/index.m3u8,https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png,CinemaxClassics.us@East,iptv-org
 Filmes,Movies,Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.m3u8,https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png,CinemaxHits.us@East,iptv-org
@@ -238,7 +236,6 @@ Filmes,Movies,Film Now (576i),https://rundle.tv/proxy5.php?src=https://thor1.syn
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Film+ (Czech Republic)",http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8,https://i.imgur.com/OBYuY3S.png,FilmPlus.cz@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Film+ (Hungary)",http://88.212.7.14/live/film_plus_hun_atk/index.m3u8,https://i.imgur.com/OWqzJyy.png,FilmPlus.hu@SD,iptv-org
 Filmes,Movies,Filmax (576p),https://s3.ideationtec.live/Filmax/Filmax.m3u8,https://i.imgur.com/eLmdZ6k.png,Filmax.pk@SD,iptv-org
-Filmes,Movies,Filmazia (576p),http://103.250.28.74:8000/play/a02k/index.m3u8,https://i.imgur.com/hpTCANa.png,Filmazia.pk@SD,iptv-org
 Filmes,Movies,FILMBOX+ Action (720p),http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png,FILMBOXPlusAction.pl@HD,iptv-org
 Filmes,Movies,FILMBOX+ Comedy (576p),http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png,FILMBOXPlusComedy.pl@Poland,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",FILMBOX+ Comedy Czechia",http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png,FILMBOXPlusComedy.pl@Czechia,iptv-org
@@ -321,8 +318,7 @@ Filmes,Movies,HBO (Czech Republic),http://88.212.15.50/live/test_hbo_hd_hevc/pla
 Filmes,Movies;Series,HBO (Romania) (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@SD,iptv-org
 Filmes,Movies,HBO Asia (720p),http://antm.dynu.net:14285/rtp/232.84.1.19:8088,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@Vietnam,iptv-org
 Filmes,Movies,HBO Asia HD (1080p),https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@HD,iptv-org
-Filmes,Movies,HBO Asia SD (576p),http://103.148.210.190:8000/play/a0s8/index.m3u8,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@SD,iptv-org
-Filmes,Movies,HBO Asia Taiwan (1080p),http://125.227.210.55:1003/VideoInput/play.ts,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@Taiwan,iptv-org
+Filmes,Movies,HBO Asia SD (720p) [Geo-blocked],https://tinyurl.com/yn3d3rmd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@SD,iptv-org
 Filmes,Movies,HBO Central Europe HD (1080p) [Geo-blocked],http://141.94.193.53/HBO_HD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBOCentralEurope.hu@HD,iptv-org
 Filmes,Movies,"como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"" group-title=""Movies"",HBO Latin America SD (1080p)",https://streaming.onnethn.com/HBO/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBOLatinAmerica.us@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"" group-title=""Movies"",HBO Mundi Latin America",https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png,HBOMundiLatinAmerica.us@SD,iptv-org
@@ -429,7 +425,6 @@ Filmes,Movies,MovieSphere Gold WFXT (1080p),https://cdn-uw2-prod.tsv2.amagi.tv/l
 Filmes,Classic;Movies,Movify Kino (576p),https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8,https://i.imgur.com/XIk5EJN.png,MovifyKino.lv@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Mozi+",http://88.212.7.14/live/mozi_plusz/index.m3u8,https://i.imgur.com/LtCnPFJ.png,MoziPlus.hu@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Moziverzum",http://88.212.7.14/live/moziverzum/index.m3u8,https://i.imgur.com/NMifecQ.png,Moziverzum.hu@SD,iptv-org
-Filmes,Movies,MultiPremier (1080p),http://168.196.127.137:6001/play/a08n/index.m3u8,https://i.imgur.com/H3PzGZW.png,MultiPremier.mx@SD,iptv-org
 Filmes,Movies,Muzhskoe kino (576p),http://185.121.1.163:8083/MuzhskoeKino/index.m3u8,https://i.imgur.com/8RN3tQC.png,Muzhskoekino.ru@SD,iptv-org
 Filmes,Movies,Muzhskoy HD (1080p),https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8,https://i.imgur.com/xyztpBf.png,Muzhskoy.ru@HD,iptv-org
 Filmes,Movies,MWD Movies [Not 24/7],http://203.81.84.130/hls/mwd_movie/index.m3u8,https://i.imgur.com/5KRsqeF.png,MWDMovies.mm@SD,iptv-org
@@ -673,7 +668,6 @@ Filmes,Movies;Series,Star Channel Latin America South,http://45.184.109.10/live/
 Filmes,Movies,Star Cinema,https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8,https://i.imgur.com/5sis895.png,StarCinema.ru@SD,iptv-org
 Filmes,Movies,Star Family (1080p),https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8,https://i.imgur.com/eGuGHnZ.png,StarFamily.ru@SD,iptv-org
 Filmes,Movies,Star Maa Movies HD (720p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8,https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540,StarMaaMovies.in@HD,iptv-org
-Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.36"" group-title=""Movies"",Star Movies",http://znty.dyndns.org:5010/hls/foxm.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png,StarMovies.pt@SD,iptv-org
 Filmes,Movies,Star Movies Middle East (720p),http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8,https://i.imgur.com/JhT3k6R.png,StarMoviesMiddleEast.ae@SD,iptv-org
 Filmes,Movies,Star Tamil Television (360p),https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=,https://i.imgur.com/fjHcr9z.jpg,StarTamilTelevision.lk@SD,iptv-org
 Filmes,Movies,Star Trek Movies,https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8,https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png,StarTrekMovies.se@SE,iptv-org
@@ -1102,8 +1096,8 @@ Series,Series,Smotrim 100% Muzhskoe (1080p),https://stream.smotrim.ru/hls2/fastt
 Series,Series,Smotrim Chestnyy Detektiv (1080p),https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8,https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg,SmotrimChestnyyDetektiv.ru@SD,iptv-org
 Series,Series,Sony One Blacklist (1080p),https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8,https://i.imgur.com/uJC8rXr.png,SonyOneBlacklist.fr@HD,iptv-org
 Series,Series,Squirrel 2 (576p),https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8,https://i.imgur.com/BDv4ubA.png,Squirrel2.es@SD,iptv-org
-Series,Series,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Series"",Star Crime (Bulgaria)",http://213.91.179.28:8000/play/a0cs,https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png,StarCrime.bg@SD,iptv-org
-Series,Series,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Series"",Star Life (Bulgaria)",http://213.91.179.28:8000/play/a0cr,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png,StarLife.bg@SD,iptv-org
+Series,Series,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Series"",Star Crime",http://213.91.179.28:8000/play/a0cs,https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png,StarCrime.bg@SD,iptv-org
+Series,Series,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Series"",Star Life",http://213.91.179.28:8000/play/a0cr,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png,StarLife.bg@SD,iptv-org
 Series,Series,Star Trek,https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8,https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png,StarTrek.us@BR,iptv-org
 Series,Series,Star Trek LatAm,https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8,https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png,StarTrek.us@LatAm,iptv-org
 Series,Series,Star Trek US,https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8,https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png,StarTrek.us@US,iptv-org
@@ -1141,7 +1135,6 @@ Series,Animation;Entertainment;Series,TL+ (1080p),https://cdn.40mediagroup.com/l
 Series,Animation;Entertainment;Family;General;Series,TL+ Santa Ana (1080p) [Not 24/7],https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8,https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png,TLPlusSantaAna.sv@HD,iptv-org
 Series,Series,Tlnovelas Latin America (1080p),http://138.121.15.230:9002/TELENOVELAS/index.m3u8,https://i.imgur.com/Rvm38Mu.png,TlnovelasLatinAmerica.mx@SD,iptv-org
 Series,Series,TNT Novelas (1080p),http://38.250.174.39:8199/play/a01k/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png,TNTNovelas.us@Panregional,iptv-org
-Series,Series,TNT Series Latin America (1080p),http://168.196.127.137:6001/play/a095/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png,TNTSeriesLatinAmerica.us@Panregional,iptv-org
 Series,Series,TNT Series Latin America Mexico (720p),https://streaming.onnethn.com/TNT_SERIES/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png,TNTSeriesLatinAmerica.us@Mexico,iptv-org
 Series,Series,"like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"" group-title=""Series"",TNT Series Latin America South",https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png,TNTSeriesLatinAmerica.us@South,iptv-org
 Series,Series,Todo Novelas (1080p),https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8,https://i.imgur.com/NuYwGok.png,TodoNovelas.es@SD,iptv-org
