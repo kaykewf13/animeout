@@ -297,7 +297,7 @@ Filmes,Movies,HBO (Czech Republic),http://88.212.15.50/live/test_hbo_hd_hevc/pla
 Filmes,Movies;Series,HBO (Romania) (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@SD,iptv-org
 Filmes,Movies,HBO Asia (720p),http://antm.dynu.net:14285/rtp/232.84.1.19:8088,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@Vietnam,iptv-org
 Filmes,Movies,HBO Asia HD (1080p),https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@HD,iptv-org
-Filmes,Movies,HBO Asia SD (720p) [Geo-blocked],https://tinyurl.com/yn3d3rmd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@SD,iptv-org
+Filmes,Movies,HBO Asia SD,https://tinyurl.com/HBOAsiaSD,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@SD,iptv-org
 Filmes,Movies,HBO Central Europe HD (1080p) [Geo-blocked],http://141.94.193.53/HBO_HD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBOCentralEurope.hu@HD,iptv-org
 Filmes,Movies,"como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"" group-title=""Movies"",HBO Latin America SD (1080p)",https://streaming.onnethn.com/HBO/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBOLatinAmerica.us@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"" group-title=""Movies"",HBO Mundi Latin America",https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png,HBOMundiLatinAmerica.us@SD,iptv-org
@@ -321,6 +321,7 @@ Filmes,Movies,iFilm Persian (1080p),https://ncdn.telewebion.ir/ifilm/live/playli
 Filmes,Movies,Illusion+ (576p),http://176.118.197.101/Illuzion+/index.m3u8,https://i.imgur.com/9GvuHQ5.png,IllusionPlus.ru@SD,iptv-org
 Filmes,Movies,Indiyskoye Kino (576p),http://185.121.1.163:8083/IndiyskoeKino/index.m3u8,https://i.imgur.com/LL8GyCh.png,IndiyskoyeKino.ru@SD,iptv-org
 Filmes,Movies;News,Indywood TV (720p),https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8,https://i.ibb.co/jT3NCPp/logo-tv.png,IndywoodTV.in@SD,iptv-org
+Filmes,Movies,InPlus Pakistan (720p),https://live.msnetworks.net/in-plus/master.m3u8,https://i.imgur.com/z5AOb2n.png,InPlusPakistan.pk@SD,iptv-org
 Filmes,Movies,Itage TV (480p),https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8,https://i.imgur.com/FP1aUPw.jpg,ItageTV.ng@SD,iptv-org
 Filmes,Movies,Jiangsu Movie Channel (576p),http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8,https://www.tvchinese.net/uploads/tv/jsys.jpg,JiangsuMovieChannel.cn@SD,iptv-org
 Filmes,Movies,Jiangxi Movie Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8,https://www.tvchinese.net/uploads/tv/jiangxi.jpg,JiangxiMovieChannel.cn@SD,iptv-org
@@ -719,6 +720,7 @@ Filmes,Movies,Zee Cinema HD (1080p),https://j6nfugukcl.gpcdn.net/tile_5/master.m
 Filmes,Movies,Zee South Flix (1080p),https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8,https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png,ZeeSouthFlix.in@HD,iptv-org
 Series,Classic;Comedy;Public;Series,3Cat Plats bruts (1080p),https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8,https://i.imgur.com/49ZENis.png,3CatPlatsbruts.es@SD,iptv-org
 Series,Series,5 Cops,https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8,https://i.imgur.com/QFPRaXK.png,5Cops.us@UK,iptv-org
+Series,Series,5Drama (1080p),http://94.130.33.171:8089/33/index.m3u8,https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg,5Drama.uk@SD,iptv-org
 Series,Series,5 minut tishiny (1080p),https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8,https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg,5minuttishiny.ru@SD,iptv-org
 Series,Series,7th Heaven,https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8,https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png,7thHeaven.se@SE,iptv-org
 Series,Series,7th Heaven DK,https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8,https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png,7thHeaven.se@DK,iptv-org
