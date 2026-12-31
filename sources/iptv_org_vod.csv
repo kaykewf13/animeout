@@ -105,7 +105,11 @@ Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",bTV Lady",http://213.91.179.28:8000/play/a05i,https://i.imgur.com/rXBPJ1e.png,bTVLady.bg@SD,iptv-org
 Filmes,Movies,Cafe Film,https://cafefhls.wns.live/hls/stream.m3u8,,CafeFilm.ir@SD,iptv-org
 Filmes,Movies,Canal Cine Dios,https://canal.mediaserver.com.co/live/cinedios.m3u8,https://i.imgur.com/S4xqZgV.png,CanalCineDios.co@SD,iptv-org
+Filmes,Movies,Canal+ Action Europe Czechia,http://176.65.153.99:3001/play/a017/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png,CanalPlusActionEurope.nl@Czechia,iptv-org
 Filmes,Movies,Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png,CanalPlusActionEurope.nl@Slovakia,iptv-org
+Filmes,Movies,Canal+ Cesko,http://176.65.153.99:3001/play/a01p/index.m3u8,https://static.wikia.nocookie.net/logopedia/images/4/40/Canal%2B_logo.svg/revision/latest?cb=20161116153721,CanalPlusCesko.cz@SD,iptv-org
+Filmes,Movies,Canal+ Classics,http://176.65.153.99:3002/play/a01u/index.m3u8,https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal%2B_Classics_2026.svg/revision/latest?cb=20261022162713,CanalPlusClassics.cz@SD,iptv-org
+Filmes,Movies,Canal+ Drama Czechia,http://176.65.153.99:3002/play/a00v/index.m3u8,https://static.wikia.nocookie.net/logopedia/images/a/ab/Canal%2B_Drama_2026.svg/revision/latest?cb=20261022161753,CanalPlusDramaCzechia.cz@SD,iptv-org
 Filmes,Movies,CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8,https://i.imgur.com/rFiaef7.png,CCTV6.cn@SD,iptv-org
 Filmes,Movies,CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8,https://i.imgur.com/rFiaef7.png,CCTV6.cn@HD,iptv-org
 Filmes,Movies,CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub,https://i.imgur.com/rEttkKm.png,CCTVStormTheater.cn@HD,iptv-org
@@ -218,7 +222,6 @@ Filmes,Movies,"like Gecko) Chrome/158.0.0.0 Safari/537.36"" group-title=""Movies
 Filmes,Movies,Film & Arts (1080p),http://200.115.120.1:8000/play/ca131/index.m3u8,https://i.imgur.com/ukdmEKD.png,FilmArts.ar@Panregional,iptv-org
 Filmes,Movies,"like Gecko) Chrome/120.0.0.0 Safari/537.36"" group-title=""Movies"",Film Cafe",http://88.212.7.14/live/film_cafe/index.m3u8,https://i.imgur.com/jaKRnzU.png,FilmCafe.hu@Hungary,iptv-org
 Filmes,Movies,Film Cafe Romania (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8,https://i.imgur.com/jaKRnzU.png,FilmCafe.hu@Romania,iptv-org
-Filmes,Movies,Film Mania Romania (480p),https://live.colatvromania.com/filmmania/manifest,https://i.imgur.com/crhsomk.png,FilmMania.hu@Romania,iptv-org
 Filmes,Movies,Film Now (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8,https://i.imgur.com/sSoRvGz.png,FilmNow.ro@SD,iptv-org
 Filmes,Movies,Film Now HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125,https://i.imgur.com/sSoRvGz.png,FilmNow.ro@HD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Film+ (Czech Republic)",http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8,https://i.imgur.com/OBYuY3S.png,FilmPlus.cz@SD,iptv-org

@@ -5183,8 +5183,16 @@ https://bravoohls.wns.live/hls/stream.m3u8
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="CANAIS",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
+#EXTINF:-1 group-title="CANAIS",Canal+ Action Europe Czechia
+http://176.65.153.99:3001/play/a017/index.m3u8
 #EXTINF:-1 group-title="CANAIS",Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 group-title="CANAIS",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
 #EXTINF:-1 group-title="CANAIS",CCTV-6 [Geo-blocked]
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 group-title="CANAIS",CCTV-6 HD (1080p)
@@ -5377,8 +5385,6 @@ http://31.148.48.15/Feniks_plus_kino/index.m3u8
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 #EXTINF:-1 group-title="CANAIS",Film & Arts (1080p)
 http://200.115.120.1:8000/play/ca131/index.m3u8
-#EXTINF:-1 group-title="CANAIS",Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 group-title="CANAIS",Filmax (576p)
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 group-title="CANAIS",FILMBOX+ Comedy Romania
