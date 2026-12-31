@@ -134,6 +134,7 @@ Filmes,Movies,Cine Friki (1080p),https://d2mr4fu91mjx9m.cloudfront.net/v1/master
 Filmes,Movies,Cine Hispano (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8,https://i.imgur.com/tfgyfrw.png,CineHispano.us@SD,iptv-org
 Filmes,Movies,Cine Horreur by Pluto TV,https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8,https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png,CineHorreurbyPlutoTV.de@FR,iptv-org
 Filmes,Movies,Cine Mexicano (720p),https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8,https://i.imgur.com/qHtOVRO.png,CineMexicano.mx@SD,iptv-org
+Filmes,Movies,Cine Mo! (576p),http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO,https://i.imgur.com/rGAOD3f.png,CineMo.ph@SD,iptv-org
 Filmes,Movies,Cine Nanar (1080p),https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8,https://i.imgur.com/YnUZd3W.png,CineNanar.fr@SD,iptv-org
 Filmes,Movies,Cine Premiere,https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8,https://i.imgur.com/PdhWTO6.png,CinePremiere.us@SD,iptv-org
 Filmes,Movies,Cine Premium (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8,https://i.imgur.com/tC3jGd4.png,CinePremium.us@SD,iptv-org
@@ -174,6 +175,7 @@ Filmes,Movies,Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.
 Filmes,Movies,Cinemax Latin America (720p),https://streaming.onnethn.com/CINEMAX/playlist.m3u8,https://i.imgur.com/cZWoJWD.png,CinemaxLatinAmerica.us@SD,iptv-org
 Filmes,Movies,CineStar 1 Bulgaria,http://213.91.179.28:8000/play/a05h,https://i.imgur.com/t9vVTLH.png,CineStar1Bulgaria.bg@SD,iptv-org
 Filmes,Movies,CineStar Action Bulgaria,http://213.91.179.28:8000/play/a06b,https://i.imgur.com/bTf7A9J.png,CineStarActionBulgaria.bg@SD,iptv-org
+Filmes,Movies,Cinethronix,http://91.235.165.117:8001/play/a00o/index.m3u8,https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736,Cinethronix.ro@SD,iptv-org
 Filmes,Movies,Cinevault 80s (540p) [Geo-blocked],https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8,https://i.imgur.com/xaCyyDd.png,Cinevault80s.us@SD,iptv-org
 Filmes,Movies,CineWow (576i),https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8,https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png,CineWow.ro@SD,iptv-org
 Filmes,Movies,City Eden KinoAction [Not 24/7],https://cityeden.catcast.tv/content/41333/index.m3u8,https://i.imgur.com/uuzuvD0.png,CityEdenKinoAction.ru@HD,iptv-org
@@ -320,7 +322,6 @@ Filmes,Movies,Hollywood (1080p),http://31.148.48.15/MGM_HD/index.m3u8,https://i.
 Filmes,Movies,Hollywood Ukraine (576p),http://dtv.vol.net.ua/Hollywood-HD/index.m3u8,https://i.imgur.com/eVqPfRk.png,HollywoodUkraine.ua@SD,iptv-org
 Filmes,Movies,HomePlus,https://homeplushls.wns.live/hls/stream.m3u8,,HomePlus.ir@SD,iptv-org
 Filmes,Movies,Horoshee Kino (720p),https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8,https://i.imgur.com/ZbOqfy4.png,HorosheeKino.ru@SD,iptv-org
-Filmes,Movies;Series,HTVC Movies (720p),https://dethich.pw/htvcphim/index.m3u8,https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png,HTVCMovies.vn@SD,iptv-org
 Filmes,Movies,IBM Soul TV (1080p),https://playtv4k.live/live/ibmsoultv/index.m3u8,https://i.imgur.com/k8QBM5W.png,IBMSoulTV.gn@SD,iptv-org
 Filmes,Movies,ICC plus (1080p),https://icchls.wns.live/hls/stream.m3u8,,ICCplus.us@SD,iptv-org
 Filmes,Movies,IFC (1080p),http://23.237.104.106:8080/USA_IFC/index.m3u8,https://i.imgur.com/bQdkyF9.png,IFC.us@East,iptv-org
@@ -607,6 +608,7 @@ Filmes,Movies,SensaCine TV x Pluto,https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.
 Filmes,Movies,ServusTV (1080p) [Geo-blocked],https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8,https://i.imgur.com/6W637Gn.png,ServusTV.at@SD,iptv-org
 Filmes,Movies;Music,Shemaroo Filmi Gaane (1080p),https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8,https://jiotvimages.cdn.jio.com/dare_images/images/channel/0d5b07555b2d4415aa9f145273095ed7.png,ShemarooFilmiGaane.in@HD,iptv-org
 Filmes,Movies,Shemaroo Josh (576p),https://cdn.pishow.tv/ott/live/337/master.m3u8,https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540,ShemarooJosh.in@SD,iptv-org
+Filmes,Movies,Showtime Extreme (720p),http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test,https://i.imgur.com/byJNJdm.png,ShowtimeExtreme.us@East,iptv-org
 Filmes,Movies,Shubh Cinema TV (720p),https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8,https://i.imgur.com/RQhorAG.png,ShubhCinemaTV.in@SD,iptv-org
 Filmes,Movies,Silk Way Cinema (1080p) [Geo-blocked],https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8,https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png,SilkWayCinema.kz@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies"",Sky Cinema Action",http://109.169.87.42:8080/stream/26/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png,SkyCinemaAction.it@SD,iptv-org
@@ -711,7 +713,6 @@ Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies
 Filmes,Movies,Videoland Movie,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie,https://i.imgur.com/nrurO3e.png,VideolandMovie.tw@SD,iptv-org
 Filmes,Movies,viju TV1000 (576p),http://185.121.1.163:8083/TV1000/index.m3u8,https://i.imgur.com/ZMsyjSr.png,vijuTV1000.ru@SD,iptv-org
 Filmes,Movies,viju TV1000 russkoe (576p),http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8,https://i.imgur.com/Meak2y4.png,vijuTV1000russkoe.ru@SD,iptv-org
-Filmes,Entertainment;Movies,Vinh Long TV 3 (720p),https://dethich.pw/thvl3/index.m3u8,https://i.imgur.com/OQXEhqu.png,VinhLongTV3.vn@SD,iptv-org
 Filmes,Movies,Warner Channel (1080p),http://38.250.174.39:8199/play/a03u/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png,WarnerChannel.us@Panregional,iptv-org
 Filmes,Movies,Warner Channel Colombia (1080p),http://38.134.250.110:8000/play/a029/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png,WarnerChannel.us@Colombia,iptv-org
 Filmes,Movies,Warner Channel Mexico (1080p) [Geo-blocked],http://15.204.246.24:8080/WarnerChannelHD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png,WarnerChannel.us@Mexico,iptv-org
@@ -865,7 +866,6 @@ Series,Series,Homes Under Hammer (720p),https://all3media-homes-under-the-hammer
 Series,Series,House of Lies,https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8,https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png,HouseofLies.se@SE,iptv-org
 Series,Series,House of Lies DK,https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8,https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png,HouseofLies.se@DK,iptv-org
 Series,Series,House of Lies NO,https://jmp2.uk/plu-693ae65fab5959c036fa6c1e.m3u8,https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png,HouseofLies.se@NO,iptv-org
-Series,Entertainment;General;Series,HTV3 (720p),https://dethich.pw/htv3/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png,HTV3.vn@SD,iptv-org
 Series,Series,iCarly,https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8,https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png,iCarly.us@BR,iptv-org
 Series,Series,iCarly LatAm,https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8,https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png,iCarly.us@LatAm,iptv-org
 Series,Series,iCarly SD,https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8,https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png,iCarly.us@SD,iptv-org
