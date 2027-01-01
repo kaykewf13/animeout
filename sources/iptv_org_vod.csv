@@ -98,7 +98,6 @@ Filmes,Movies,Bom Cine (576p),https://squirrel.cdn.plenitas.pro/bomcine/hls/mast
 Filmes,Movies;Series,Bonanza,https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8,https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png,Bonanza.us@SD,iptv-org
 Filmes,Movies;Series,Bonanza CA,https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8,https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png,Bonanza.us@CA,iptv-org
 Filmes,Movies,Boreal (720p) [Not 24/7],https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8,https://i.imgur.com/KSquHTG.png,Boreal.do@SD,iptv-org
-Filmes,Movies,Box Hits (720p),http://antm.dynu.net:14285/rtp/232.84.1.10:8034,https://i.imgur.com/kL9ubfw.png,BoxHits.vn@SD,iptv-org
 Filmes,Movies,Bravo Farsi TV (360p),https://bravoohls.wns.live/hls/stream.m3u8,https://i.ibb.co/yynxRTS/Bravo-Farsi.jpg,BravoFarsiTV.ir@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",bTV Action",http://213.91.179.28:8000/play/a04n,https://i.imgur.com/hGUXHuT.png,bTVAction.bg@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",bTV Cinema",http://213.91.179.28:8000/play/a04i,https://i.imgur.com/uV81rS4.png,bTVCinema.bg@SD,iptv-org
@@ -150,7 +149,7 @@ Filmes,Movies,Cine Thrillers by Pluto TV,https://jmp2.uk/plu-60c3472a51a2050008d
 Filmes,Movies,Cine Western (France) (1080p),https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8,https://i.imgur.com/tteOFkL.png,CineWestern.fr@SD,iptv-org
 Filmes,Movies,Cine Western (Spain) (1080p),https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8,https://i.imgur.com/2UROzSc.png,CineWestern.es@SD,iptv-org
 Filmes,Movies,Cine Western by Pluto TV,https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8,https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png,CineWesternbyPlutoTV.de@FR,iptv-org
-Filmes,Movies,Cine+ Classic (1080p),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027,https://i.imgur.com/y2zeLS3.jpeg,CinePlusClassic.fr@SD,iptv-org
+Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",Cine+ Classic",http://99.27.51.147/CineClassic/index.m3u8,https://i.imgur.com/y2zeLS3.jpeg,CinePlusClassic.fr@SD,iptv-org
 Filmes,Movies,Cine.Ar (1080p),http://200.50.155.180:8010/play/a0h12/index.m3u8,https://i.imgur.com/Iozv4tT.png,CineAr.ar@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",cine.box",http://212.70.131.37:8000/play/a08b,,cinebox.bg@SD,iptv-org
 Filmes,Movies,Cinecanal (1080p),http://15.204.246.24:8080/CinecanalHD/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png,Cinecanal.us@Panregional,iptv-org
@@ -250,7 +249,6 @@ Filmes,Movies,FILMBOX+ Love & Crime Romania,https://nosignal1.antenaplay.ro/hls/
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",FILMBOX+ One Bulgaria",http://213.91.179.28:8000/play/a06i,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@Bulgaria,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",FILMBOX+ One Czechia",http://88.212.15.50/live/test_filmbox/playlist.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@Czechia,iptv-org
 Filmes,Movies,FILMBOX+ One Magyar,http://88.212.7.14/live/filmbox_hungary/index.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@Magyar,iptv-org
-Filmes,Movies,FILMBOX+ One Nederland,http://46.149.191.219:9100/play/a015,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@Nederland,iptv-org
 Filmes,Movies,"like Gecko) Chrome/152.0.0.0 Safari/537.36"" group-title=""Movies"",FILMBOX+ One Romania (576p)",https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@Romania,iptv-org
 Filmes,Movies,FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked],https://s70378.cdn.ngenix.net/filmbox/index.m3u8,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png,FILMBOXPlusOne.pl@UkraineBaltics,iptv-org
 Filmes,Movies,Filmes Suspense,https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8,https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png,FilmesSuspense.us@BR,iptv-org
@@ -307,6 +305,7 @@ Filmes,Movies;Series,HBO 3 Central Europe HD (1080p) [Geo-blocked],http://141.94
 Filmes,Movies,HBO (Czech Republic),http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8,https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924,HBO.cz@SD,iptv-org
 Filmes,Movies;Series,HBO (Romania) (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@SD,iptv-org
 Filmes,Movies;Series,HBO (Romania) HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@HD,iptv-org
+Filmes,Movies;Series,HBO (United States) (720p),http://tvsen7.aynascope.net/hbo/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.us@East,iptv-org
 Filmes,Movies,HBO Asia (720p),http://antm.dynu.net:14285/rtp/232.84.1.19:8088,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@Vietnam,iptv-org
 Filmes,Movies,HBO Asia HD (1080p),https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@HD,iptv-org
 Filmes,Movies,HBO Asia SD,https://tinyurl.com/HBOAsiaSD,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@SD,iptv-org
@@ -448,6 +447,7 @@ Filmes,Movies,Paramount Movie Channel,https://jmp2.uk/plu-5cb0cae7a461406ffe3f52
 Filmes,Movies;Series,Paramount Network (Netherlands),http://195.184.91.188:8080/play/14/index.m3u8,https://i.imgur.com/I0JJySN.png,ParamountNetwork.nl@SD,iptv-org
 Filmes,Movies;Series,Paramount Network (United States) (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png,ParamountNetwork.us@East,iptv-org
 Filmes,Movies,Paramount+ Picks,https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8,https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg,ParamountPlusPicks.us@SD,iptv-org
+Filmes,Movies;Series,Paramount+ with Showtime (720p),http://4.30.180.36:8420/showtime/index.m3u8?token=test,https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png,ParamountPluswithShowtime.us@East,iptv-org
 Filmes,Movies,Patriot (720p),https://stream.smotrim.ru/hls2/static/playlist_4.m3u8,https://patriotkanal.ru/assets/cached/2025/02/resize/264_112_q100_patriot-only-logo.png,Patriot.ru@SD,iptv-org
 Filmes,Movies,Persiana Cinema,https://cinehls.persiana.live/hls/stream.m3u8,https://i.imgur.com/hgIro9r.png,PersianaCinema.fr@SD,iptv-org
 Filmes,Movies,Persiana Family,https://familyhls.persiana.live/hls/stream.m3u8,https://i.imgur.com/lMZsuWi.png,PersianaFamily.fr@SD,iptv-org
