@@ -743,8 +743,9 @@ Canais,Italy,Rai Scuola Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.h
 Canais,Italy,Rai Sport Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5,https://i.imgur.com/xsGljsb.png,channel-playlist:free-tv-br
 Canais,Italy,Turbo,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8,https://i.imgur.com/TjjVjV0.png,channel-playlist:free-tv-br
 Canais,Italy,Sportitalia Plus,https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8,https://i.imgur.com/hu56Ya5.png,channel-playlist:free-tv-br
-Canais,Italy,Travel TV,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8,https://i.imgur.com/aXAUyLN.png,channel-playlist:free-tv-br
+Canais,Italy,Club TV,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8,https://i.imgur.com/Kbt9TIY.png,channel-playlist:free-tv-br
 Canais,Italy,Donna TV Ⓢ,https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8,https://i.imgur.com/Aa1Abme.png,channel-playlist:free-tv-br
+Canais,Italy,IlSole24OreTV,https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8,https://i.imgur.com/aSLZyml.png,channel-playlist:free-tv-br
 Canais,Italy,SuperTennis,https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8,https://i.imgur.com/GzsPlbX.png,channel-playlist:free-tv-br
 Canais,Italy,Alma TV,https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8,https://i.imgur.com/Y8JiDwN.png,channel-playlist:free-tv-br
 Canais,Italy,Radio 105 TV Ⓖ,https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8,https://i.imgur.com/3NiLKvj.png,channel-playlist:free-tv-br
@@ -755,7 +756,6 @@ Canais,Italy,Radio KISS KISS TV,https://kk.fluid.stream/KKMulti/smil:KissKissTV.
 Canais,Italy,Rai Radio 2 Visual Radio,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=rainet/4.0.5,https://i.imgur.com/nVBet0h.png,channel-playlist:free-tv-br
 Canais,Italy,RTL 102.5 Traffic,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8,https://i.imgur.com/GH7byqm.jpeg,channel-playlist:free-tv-br
 Canais,Italy,MAN-GA,https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u,https://i.imgur.com/8a6WYU2.png,channel-playlist:free-tv-br
-Canais,Italy,Radio24-IlSole24OreTV,https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8,https://i.imgur.com/NTqrdWW.png,channel-playlist:free-tv-br
 Canais,Italy,BeJoy.Kids,https://stream.paroledivita.org/bejoy.m3u8,https://i.imgur.com/zuR9Go5.png,channel-playlist:free-tv-br
 Canais,Italy,Gambero Rosso,https://cdndirector.dailymotion.com/cdn/live/video/x9us6y4.m3u8?sec=h5bGwJYFZy9AO66NpfTxbhTni9e637DUu_SUPhn3MewWKmiD4Rmw0UuwfufSVb3G,https://i.imgur.com/RApMW5x.png,channel-playlist:free-tv-br
 Canais,Italy,RadioFreccia,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8,https://i.imgur.com/J5N9F7Z.png,channel-playlist:free-tv-br
@@ -771,6 +771,7 @@ Canais,Italy,Rai Italia Nord America,https://d3k8wzt41aflvx.cloudfront.net/RAIUS
 Canais,Italy,Rai Italia Sud America,https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8,https://i.imgur.com/riXPOTh.png,channel-playlist:free-tv-br
 Canais,Italy,Rai World Premium,https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8,https://i.imgur.com/q1EHOhz.png,channel-playlist:free-tv-br
 Canais,Italy,Sportitalia SOLOCALCIO Ⓖ,https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8,https://i.imgur.com/hu56Ya5.png,channel-playlist:free-tv-br
+Canais,Italy,BIKE Channel,https://streamcdnf45-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8,https://i.imgur.com/4IzVSQI.png,channel-playlist:free-tv-br
 Canais,Italy,Radio Montecarlo TV Ⓖ,https://live02-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/index.m3u8,https://i.imgur.com/3TMMXmS.png,channel-playlist:free-tv-br
 Canais,Italy,Virgin Radio TV Ⓖ,https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8,https://i.imgur.com/7Im3HI1.png,channel-playlist:free-tv-br
 Canais,Italy,Senato TV,https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8,https://i.imgur.com/FoQoNZW.png,channel-playlist:free-tv-br

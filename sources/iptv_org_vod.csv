@@ -158,6 +158,7 @@ Filmes,Movies,Cinecanal South,http://45.184.109.10/live/69393EAE6ADBC65A68F94202
 Filmes,Movies,CineLatino (720p),http://200.115.120.1:8000/play/ca129/index.m3u8,https://i.imgur.com/2V0R0xT.png,CineLatino.mx@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/144.0.0.0 Safari/537.36"" group-title=""Movies"",Cinema (Mongolia) (1080p)",https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd,https://www.mongolsat.mn/assets/img/channel/914.png,Cinema.mn@SD,iptv-org
 Filmes,Movies,Cinema (Russia),http://catchup.videoline.ru/cinema/playlist.m3u8,https://i.imgur.com/b5e9qUA.png,Cinema.ru@SD,iptv-org
+Filmes,Movies,CineMaraton (576i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187,https://i.imgur.com/BY8UZa0.png,CineMaraton.ro@SD,iptv-org
 Filmes,Movies,Cinemaraton Plus (1080i),https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8,https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png,CinemaratonPlus.ro@HD,iptv-org
 Filmes,Movies,CinemaWorld Vietnam (720p),http://antm.dynu.net:14285/rtp/232.84.1.44:8244,https://i.imgur.com/D2qNVZ7.png,CinemaWorld.my@Vietnam,iptv-org
 Filmes,Movies,Cinemax 2,http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png,Cinemax2.cz@Czechia,iptv-org
@@ -224,6 +225,7 @@ Filmes,Movies,Film & Arts (1080p),http://200.115.120.1:8000/play/ca131/index.m3u
 Filmes,Movies,"like Gecko) Chrome/120.0.0.0 Safari/537.36"" group-title=""Movies"",Film Cafe",http://88.212.7.14/live/film_cafe/index.m3u8,https://i.imgur.com/jaKRnzU.png,FilmCafe.hu@Hungary,iptv-org
 Filmes,Movies,Film Cafe Romania (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8,https://i.imgur.com/jaKRnzU.png,FilmCafe.hu@Romania,iptv-org
 Filmes,Movies,Film Now (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8,https://i.imgur.com/sSoRvGz.png,FilmNow.ro@SD,iptv-org
+Filmes,Movies,Film Now HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125,https://i.imgur.com/sSoRvGz.png,FilmNow.ro@HD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Film+ (Czech Republic)",http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8,https://i.imgur.com/OBYuY3S.png,FilmPlus.cz@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/130.0.0.0 Safari/537.36"" group-title=""Movies"",Film+ (Hungary)",http://88.212.7.14/live/film_plus_hun_atk/index.m3u8,https://i.imgur.com/OWqzJyy.png,FilmPlus.hu@SD,iptv-org
 Filmes,Movies,Filmax (576p),https://s3.ideationtec.live/Filmax/Filmax.m3u8,https://i.imgur.com/eLmdZ6k.png,Filmax.pk@SD,iptv-org
@@ -291,15 +293,18 @@ Filmes,Movies,Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/
 Filmes,Movies,HBO 2 (Czech Republic),http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8,https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226,HBO2.cz@SD,iptv-org
 Filmes,Movies;Series,HBO 2 (Poland) (1080p),http://185.227.34.179:8080/hbo-2-hd/index.m3u8,https://i.imgur.com/2e3muOJ.png,HBO2.pl@SD,iptv-org
 Filmes,Movies;Series,HBO 2 (Romania) (576i),https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8,https://i.imgur.com/53mBgZI.png,HBO2.ro@SD,iptv-org
+Filmes,Movies;Series,HBO 2 (Romania) HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135,https://i.imgur.com/53mBgZI.png,HBO2.ro@HD,iptv-org
 Filmes,Movies;Series,HBO 2 Central Europe HD (1080p) [Geo-blocked],http://141.94.193.53/HBO2_HD/index.m3u8,https://i.imgur.com/JiWBsLQ.png,HBO2CentralEurope.hu@HD,iptv-org
 Filmes,Movies;Series,HBO 2 Latin America (720p),https://streaming.onnethn.com/HBO2/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png,HBO2LatinAmerica.us@SD,iptv-org
 Filmes,Movies;Series,HBO 2 Latin America HD (1080p),http://45.171.64.30:6060/play/a00i/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png,HBO2LatinAmerica.us@HD,iptv-org
 Filmes,Movies,HBO 3 (Czech Republic),http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8,https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202,HBO3.cz@SD,iptv-org
 Filmes,Movies,HBO 3 (Poland) (1080p),http://185.227.34.179:8080/hbo-3-hd/index.m3u8,https://i.imgur.com/3QIHh2V.png,HBO3.pl@SD,iptv-org
 Filmes,Movies,HBO 3 (Romania) (576i),https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8,https://i.imgur.com/3QIHh2V.png,HBO3.ro@SD,iptv-org
+Filmes,Movies,HBO 3 (Romania) HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137,https://i.imgur.com/3QIHh2V.png,HBO3.ro@HD,iptv-org
 Filmes,Movies;Series,HBO 3 Central Europe HD (1080p) [Geo-blocked],http://141.94.193.53/HBO3_HD/index.m3u8,https://i.imgur.com/3QIHh2V.png,HBO3CentralEurope.hu@HD,iptv-org
 Filmes,Movies,HBO (Czech Republic),http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8,https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924,HBO.cz@SD,iptv-org
 Filmes,Movies;Series,HBO (Romania) (576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@SD,iptv-org
+Filmes,Movies;Series,HBO (Romania) HD (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.ro@HD,iptv-org
 Filmes,Movies;Series,HBO (United States) (720p),http://tvsen7.aynascope.net/hbo/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png,HBO.us@East,iptv-org
 Filmes,Movies,HBO Asia (720p),http://antm.dynu.net:14285/rtp/232.84.1.19:8088,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@Vietnam,iptv-org
 Filmes,Movies,HBO Asia HD (1080p),https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png,HBOAsia.sg@HD,iptv-org
@@ -701,6 +706,7 @@ Filmes,Movies,Viasat Kino (Romania) (576i),http://91.235.165.117:8001/play/a055/
 Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies"",Viasat Kino (Ukraine)",http://138.201.201.47/playlist.php?id=viasat_kino,https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg,ViasatKino.ua@SD,iptv-org
 Filmes,Movies,Viasat Kino (Ukraine) Balkan (1080p),http://176.61.157.250/TV1000/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg,ViasatKino.ua@Balkan,iptv-org
 Filmes,Movies,"like Gecko) Chrome/149.0.0.0 Safari/537.3"" group-title=""Movies"",Viasat Kino (Ukraine) Bulgaria",http://85.14.32.26:8800/udp/239.100.10.100:5000,https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg,ViasatKino.ua@Bulgaria,iptv-org
+Filmes,Movies,Viasat Kino (Ukraine) Romania (576i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189,https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg,ViasatKino.ua@Romania,iptv-org
 Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies"",Viasat Kino Action",http://138.201.201.47/playlist.php?id=viasat_action,https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526,ViasatKinoAction.ua@SD,iptv-org
 Filmes,Comedy;Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Comedy;Movies"",Viasat Kino Comedy",http://138.201.201.47/playlist.php?id=viasat_comedy,https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506,ViasatKinoComedy.ua@SD,iptv-org
 Filmes,Movies,"like Gecko) Chrome/156.0.0.0 Safari/537.36"" group-title=""Movies"",Viasat Kino World",http://138.201.201.47/playlist.php?id=viasat_world,https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132,ViasatKinoWorld.ua@SD,iptv-org
@@ -1101,7 +1107,7 @@ Series,Comedy;Family;Series,Velvet. Series Hits (1080p),https://cdn.rostelekom-t
 Series,Family;Series,Velvet. Svaty (1080p),https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8,https://interra-cdn-europe1.b-cdn.net/svatyv.png,VelvetSvaty.ru@HD,iptv-org
 Series,Comedy;Family;Series,Velvet. World Series (1080p),https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8,https://antiabuse-container.b-cdn.net/mirseriallogo.png,VelvetWorldSeries.ru@HD,iptv-org
 Series,Series,"like Gecko) Chrome/120.0.0.0 Safari/537.36"" group-title=""Series"",Viasat Epic Drama Czechia",http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg,ViasatEpicDrama.uk@Czechia,iptv-org
-Series,Series,Viasat Epic Drama Romania (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8,https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg,ViasatEpicDrama.uk@Romania,iptv-org
+Series,Series,Viasat Epic Drama Romania (1080i),https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035,https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg,ViasatEpicDrama.uk@Romania,iptv-org
 Series,Series,Viasat Epic Drama Ukraine (576p),http://195.189.60.253/118/index.m3u8,https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg,ViasatEpicDrama.uk@Ukraine,iptv-org
 Series,Series,Videoland Drama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama,https://drama.videoland.com.tw/images/drama_logo.png,VideolandDrama.tw@SD,iptv-org
 Series,Series,Viva Telenovelas (1080p),https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8,https://static.g-cdn.app/streams/viva-il.png,VivaTelenovelas.il@SD,iptv-org
